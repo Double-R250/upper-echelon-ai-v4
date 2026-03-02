@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upper Echelon AI | Luxury Streetwear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1 class="chrome-text">UPPER ECHELON AI</h1>
+            <p>Version 4 — Autonomous Capsule Generator</p>
+        </header>
+
+        <main>
+            <div class="panel controls">
+                <div class="input-group">
+                    <label>Theme</label>
+                    <input type="text" id="theme" placeholder="e.g., Dystopian Renaissance">
+                </div>
+                <div class="input-group">
+                    <label>Mood</label>
+                    <input type="text" id="mood" placeholder="e.g., Aggressive, Minimal, Avant-Garde">
+                </div>
+                <div class="input-group">
+                    <label>Brand DNA</label>
+                    <select id="brandDna">
+                        <option value="Balenciaga x Rick Owens">Balenciaga x Rick Owens</option>
+                        <option value="Chrome Hearts x Off-White">Chrome Hearts x Off-White</option>
+                        <option value="Yeezy x Alyx">Yeezy x Alyx</option>
+                        <option value="Maison Margiela x Arc'teryx">Maison Margiela x Arc'teryx</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Collection Size</label>
+                    <input type="number" id="size" value="3" min="1" max="10">
+                </div>
+                
+                <button id="generateBtn" class="chrome-btn">Generate Capsule Collection</button>
+            </div>
+
+            <div class="panel output">
+                <div id="loading" class="hidden">
+                    <p class="pulse">Extracting DNA & Consulting AI...</p>
+                </div>
+                <div id="resultContent">
+                    <p id="aiTextOutput"></p>
+                    <div class="canvas-container hidden" id="canvasWrapper">
+                        <canvas id="mockupCanvas" width="600" height="600"></canvas>
+                        <button id="downloadBtn" class="chrome-btn outline">Download Tech-Pack PNG</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
